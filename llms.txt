@@ -1,0 +1,27 @@
+# Hårcenter
+
+> Hårcenter är frisören på Östra Storgatan 5 i Nyköping, med klippning och behandlingar. 4,4 av 5 i 83 omdömen på Google. Boka direkt.
+
+## Kontakt och plats
+- Adress: Östra Storgatan 5, 611 34 Nyköping
+- Telefon: 0155-26 74 74
+- Karta: https://www.google.com/maps/place/?q=place_id:ChIJpy0cHXEtX0YRzrtq94CPU4c
+- Hemsida: https://EdwinThai.github.io/site-7a35c426-db1e-4b31-a2ea-16fa3e17b2ef/
+
+## Öppettider
+- Måndag–fredag: 09:30–18:00
+- Lördag: 10:00–14:00
+- Söndag: stängt
+
+## Boka tid
+- Boka direkt på hemsidan: https://EdwinThai.github.io/site-7a35c426-db1e-4b31-a2ea-16fa3e17b2ef/#tjanster (välj tjänst och tid; bekräftelse kommer med e-post).
+
+## Vanliga frågor
+- Hur bokar jag?
+  Välj en behandling i prislistan och tryck på Boka. Välj sedan frisör och en tid som passar, och fyll i dina uppgifter. Tiden är bokad direkt.
+- Kan jag avboka eller flytta min tid?
+  Ja. Ring oss så hjälper vi dig.
+- Hur långt fram kan jag boka?
+  Upp till sex månader framåt, direkt här på sidan.
+- Varför står det "från" vid vissa priser?
+  Priset kan bero på hårets längd och tjocklek, och på vad behandlingen kräver. Fråga gärna om du vill veta mer innan ditt besök.
