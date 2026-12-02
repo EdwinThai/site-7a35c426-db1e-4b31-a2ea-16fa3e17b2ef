@@ -1,0 +1,19 @@
+# Hårcenter: sökmotorer och AI-tjänster är välkomna att läsa allt här.
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://EdwinThai.github.io/site-7a35c426-db1e-4b31-a2ea-16fa3e17b2ef/sitemap.xml
